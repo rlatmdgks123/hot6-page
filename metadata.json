@@ -1,0 +1,6 @@
+{
+  "name": "HOT6 — 한계를 깨우는 짜릿한 에너지",
+  "description": "대한민국 대표 에너지 음료 브랜드 핫식스(HOT6)의 브랜드 스토리, 제품 라인업, e스포츠 캠페인을 소개하는 인터랙티브 브랜드 쇼케이스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
